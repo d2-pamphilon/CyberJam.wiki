@@ -1,3 +1,3 @@
 Welcome to the CyberJam wiki!
 
-![](http://imgur.com/Xqpy2Qx)
+![](http://i.imgur.com/Xqpy2Qx.png)
